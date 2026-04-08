@@ -1,0 +1,791 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* YouTubeMinusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001; };
+		A10002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002; };
+		A10003 /* DependencyContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003; };
+		A10004 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004; };
+		A10005 /* VideoRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005; };
+		A10006 /* CreatorRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006; };
+		A10007 /* PlaylistRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007; };
+		A10008 /* DownloadRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008; };
+		A10009 /* YTDLPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009; };
+		A10010 /* YTDLPError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010; };
+		A10011 /* DownloadQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011; };
+		A10012 /* MetadataExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012; };
+		A10013 /* SubtitleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013; };
+		A10014 /* LibraryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014; };
+		A10015 /* CreatorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015; };
+		A10016 /* PlaylistService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016; };
+		A10017 /* PlayerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017; };
+		A10018 /* SubtitleRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018; };
+		A10019 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10019; };
+		A10020 /* CreatorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10020; };
+		A10021 /* CreatorDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10021; };
+		A10022 /* PlaylistsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10022; };
+		A10023 /* PlaylistDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10023; };
+		A10024 /* VideoCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10024; };
+		A10025 /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10025; };
+		A10026 /* ActiveDownloadRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10026; };
+		A10027 /* PasteLinkSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10027; };
+		A10028 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10028; };
+		A10029 /* SubtitleOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10029; };
+		A10030 /* AVPlayerViewController+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10030; };
+		A10031 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10031; };
+		A10032 /* StorageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10032; };
+		A10033 /* ThumbnailImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10033; };
+		A10034 /* CreatorAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10034; };
+		A10035 /* ProgressRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10035; };
+		A10036 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10036; };
+		A10037 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10037; };
+		A10038 /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10038; };
+		A10039 /* URL+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10039; };
+		A10040 /* String+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10040; };
+		A10041 /* FileSystemHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10041; };
+		A10042 /* DurationFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10042; };
+		A10043 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10043; };
+		A10044 /* yt-dlp in Resources */ = {isa = PBXBuildFile; fileRef = B10045; };
+		A10046 /* SubtitleSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10046; };
+		A10047 /* SubtitleSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10047; };
+		A10048 /* NativeYTExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10048; };
+		A10049 /* NativeVideoDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10049; };
+		A10050 /* PythonBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10050; };
+		A10060 /* BackgroundAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10060; };
+		A10051 /* YTDLPService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10051; };
+		A10052 /* Python.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10052; };
+		A10053 /* Python.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B10052; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A10054 /* python in Resources */ = {isa = PBXBuildFile; fileRef = B10053; };
+		A10055 /* PythonHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = B10055; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000 /* YouTubeMinus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YouTubeMinus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10001 /* YouTubeMinusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeMinusApp.swift; sourceTree = "<group>"; };
+		B10002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B10003 /* DependencyContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyContainer.swift; sourceTree = "<group>"; };
+		B10004 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		B10005 /* VideoRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoRecord.swift; sourceTree = "<group>"; };
+		B10006 /* CreatorRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatorRecord.swift; sourceTree = "<group>"; };
+		B10007 /* PlaylistRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistRecord.swift; sourceTree = "<group>"; };
+		B10008 /* DownloadRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadRecord.swift; sourceTree = "<group>"; };
+		B10009 /* YTDLPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTDLPManager.swift; sourceTree = "<group>"; };
+		B10010 /* YTDLPError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTDLPError.swift; sourceTree = "<group>"; };
+		B10011 /* DownloadQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueue.swift; sourceTree = "<group>"; };
+		B10012 /* MetadataExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetadataExtractor.swift; sourceTree = "<group>"; };
+		B10013 /* SubtitleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleManager.swift; sourceTree = "<group>"; };
+		B10014 /* LibraryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryManager.swift; sourceTree = "<group>"; };
+		B10015 /* CreatorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatorService.swift; sourceTree = "<group>"; };
+		B10016 /* PlaylistService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistService.swift; sourceTree = "<group>"; };
+		B10017 /* PlayerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerManager.swift; sourceTree = "<group>"; };
+		B10018 /* SubtitleRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleRenderer.swift; sourceTree = "<group>"; };
+		B10019 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		B10020 /* CreatorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatorsView.swift; sourceTree = "<group>"; };
+		B10021 /* CreatorDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatorDetailView.swift; sourceTree = "<group>"; };
+		B10022 /* PlaylistsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistsView.swift; sourceTree = "<group>"; };
+		B10023 /* PlaylistDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistDetailView.swift; sourceTree = "<group>"; };
+		B10024 /* VideoCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoCardView.swift; sourceTree = "<group>"; };
+		B10025 /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
+		B10026 /* ActiveDownloadRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveDownloadRow.swift; sourceTree = "<group>"; };
+		B10027 /* PasteLinkSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteLinkSheet.swift; sourceTree = "<group>"; };
+		B10028 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		B10029 /* SubtitleOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleOverlayView.swift; sourceTree = "<group>"; };
+		B10030 /* AVPlayerViewController+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AVPlayerViewController+Ext.swift"; sourceTree = "<group>"; };
+		B10031 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B10032 /* StorageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageView.swift; sourceTree = "<group>"; };
+		B10033 /* ThumbnailImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailImageView.swift; sourceTree = "<group>"; };
+		B10034 /* CreatorAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatorAvatarView.swift; sourceTree = "<group>"; };
+		B10035 /* ProgressRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRingView.swift; sourceTree = "<group>"; };
+		B10036 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		B10037 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B10038 /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		B10039 /* URL+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URL+Extensions.swift"; sourceTree = "<group>"; };
+		B10040 /* String+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extensions.swift"; sourceTree = "<group>"; };
+		B10041 /* FileSystemHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSystemHelper.swift; sourceTree = "<group>"; };
+		B10042 /* DurationFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DurationFormatter.swift; sourceTree = "<group>"; };
+		B10043 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10044 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10045 /* yt-dlp */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = "yt-dlp"; sourceTree = "<group>"; };
+		B10046 /* SubtitleSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleSettings.swift; sourceTree = "<group>"; };
+		B10047 /* SubtitleSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleSettingsSheet.swift; sourceTree = "<group>"; };
+		B10048 /* NativeYTExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeYTExtractor.swift; sourceTree = "<group>"; };
+		B10049 /* NativeVideoDownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeVideoDownloader.swift; sourceTree = "<group>"; };
+		B10050 /* PythonBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PythonBridge.swift; sourceTree = "<group>"; };
+		B10060 /* BackgroundAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundAudio.swift; sourceTree = "<group>"; };
+		B10051 /* YTDLPService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTDLPService.swift; sourceTree = "<group>"; };
+		B10052 /* Python.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Python.xcframework; sourceTree = "<group>"; };
+		B10053 /* python */ = {isa = PBXFileReference; lastKnownFileType = folder; path = python; sourceTree = "<group>"; };
+		B10054 /* YouTubeMinus-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "YouTubeMinus-Bridging-Header.h"; sourceTree = "<group>"; };
+		B10055 /* PythonHelper.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PythonHelper.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10052 /* Python.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000 = {
+			isa = PBXGroup;
+			children = (
+				G10001 /* YouTubeMinus */,
+				B10052 /* Python.xcframework */,
+				G10099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000 /* YouTubeMinus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G10001 /* YouTubeMinus */ = {
+			isa = PBXGroup;
+			children = (
+				G10002 /* App */,
+				G10003 /* Core */,
+				G10010 /* UI */,
+				G10020 /* Resources */,
+				G10030 /* Supporting */,
+				B10054 /* YouTubeMinus-Bridging-Header.h */,
+			);
+			path = YouTubeMinus;
+			sourceTree = "<group>";
+		};
+		G10002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10001 /* YouTubeMinusApp.swift */,
+				B10002 /* AppDelegate.swift */,
+				B10003 /* DependencyContainer.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10003 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				G10004 /* Database */,
+				G10006 /* Downloader */,
+				G10007 /* Library */,
+				G10008 /* Player */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		G10004 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				B10004 /* DatabaseManager.swift */,
+				G10005 /* Models */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		G10005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10005 /* VideoRecord.swift */,
+				B10006 /* CreatorRecord.swift */,
+				B10007 /* PlaylistRecord.swift */,
+				B10008 /* DownloadRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10006 /* Downloader */ = {
+			isa = PBXGroup;
+			children = (
+				B10009 /* YTDLPManager.swift */,
+				B10010 /* YTDLPError.swift */,
+				B10011 /* DownloadQueue.swift */,
+				B10012 /* MetadataExtractor.swift */,
+				B10013 /* SubtitleManager.swift */,
+				B10048 /* NativeYTExtractor.swift */,
+				B10049 /* NativeVideoDownloader.swift */,
+				B10050 /* PythonBridge.swift */,
+				B10060 /* BackgroundAudio.swift */,
+				B10051 /* YTDLPService.swift */,
+				B10055 /* PythonHelper.m */,
+			);
+			path = Downloader;
+			sourceTree = "<group>";
+		};
+		G10007 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				B10014 /* LibraryManager.swift */,
+				B10015 /* CreatorService.swift */,
+				B10016 /* PlaylistService.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		G10008 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				B10017 /* PlayerManager.swift */,
+				B10018 /* SubtitleRenderer.swift */,
+				B10046 /* SubtitleSettings.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		G10010 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				G10011 /* Library */,
+				G10012 /* Downloads */,
+				G10013 /* Player */,
+				G10014 /* Settings */,
+				G10015 /* Components */,
+				B10037 /* OnboardingView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		G10011 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				B10019 /* LibraryView.swift */,
+				B10020 /* CreatorsView.swift */,
+				B10021 /* CreatorDetailView.swift */,
+				B10022 /* PlaylistsView.swift */,
+				B10023 /* PlaylistDetailView.swift */,
+				B10024 /* VideoCardView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		G10012 /* Downloads */ = {
+			isa = PBXGroup;
+			children = (
+				B10025 /* DownloadsView.swift */,
+				B10026 /* ActiveDownloadRow.swift */,
+				B10027 /* PasteLinkSheet.swift */,
+			);
+			path = Downloads;
+			sourceTree = "<group>";
+		};
+		G10013 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				B10028 /* PlayerView.swift */,
+				B10029 /* SubtitleOverlayView.swift */,
+				B10030 /* AVPlayerViewController+Ext.swift */,
+				B10047 /* SubtitleSettingsSheet.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		G10014 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B10031 /* SettingsView.swift */,
+				B10032 /* StorageView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		G10015 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B10033 /* ThumbnailImageView.swift */,
+				B10034 /* CreatorAvatarView.swift */,
+				B10035 /* ProgressRingView.swift */,
+				B10036 /* EmptyStateView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G10020 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10043 /* Assets.xcassets */,
+				B10044 /* Info.plist */,
+				B10045 /* yt-dlp */,
+				B10053 /* python */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G10030 /* Supporting */ = {
+			isa = PBXGroup;
+			children = (
+				G10031 /* Extensions */,
+				G10032 /* Utilities */,
+			);
+			path = Supporting;
+			sourceTree = "<group>";
+		};
+		G10031 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				B10038 /* Color+Extensions.swift */,
+				B10039 /* URL+Extensions.swift */,
+				B10040 /* String+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		G10032 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B10041 /* FileSystemHelper.swift */,
+				B10042 /* DurationFormatter.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10001 /* YouTubeMinus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10003 /* Build configuration list for PBXNativeTarget "YouTubeMinus" */;
+			buildPhases = (
+				S10001 /* Sources */,
+				F10001 /* Frameworks */,
+				R10001 /* Resources */,
+				E10001 /* Embed Frameworks */,
+				RS10001 /* Install Python Support */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YouTubeMinus;
+			packageProductDependencies = (
+				D10001 /* GRDB */,
+				D10002 /* Kingfisher */,
+				D10003 /* Factory */,
+			);
+			productName = YouTubeMinus;
+			productReference = B10000 /* YouTubeMinus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					T10001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C10001 /* Build configuration list for PBXProject "YouTubeMinus" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10000;
+			packageReferences = (
+				PR10001 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+				PR10002 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				PR10003 /* XCRemoteSwiftPackageReference "Factory" */,
+			);
+			productRefGroup = G10099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10001 /* YouTubeMinus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10043 /* Assets.xcassets in Resources */,
+				A10044 /* yt-dlp in Resources */,
+				A10054 /* python in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001 /* YouTubeMinusApp.swift in Sources */,
+				A10002 /* AppDelegate.swift in Sources */,
+				A10003 /* DependencyContainer.swift in Sources */,
+				A10004 /* DatabaseManager.swift in Sources */,
+				A10005 /* VideoRecord.swift in Sources */,
+				A10006 /* CreatorRecord.swift in Sources */,
+				A10007 /* PlaylistRecord.swift in Sources */,
+				A10008 /* DownloadRecord.swift in Sources */,
+				A10009 /* YTDLPManager.swift in Sources */,
+				A10010 /* YTDLPError.swift in Sources */,
+				A10011 /* DownloadQueue.swift in Sources */,
+				A10012 /* MetadataExtractor.swift in Sources */,
+				A10013 /* SubtitleManager.swift in Sources */,
+				A10014 /* LibraryManager.swift in Sources */,
+				A10015 /* CreatorService.swift in Sources */,
+				A10016 /* PlaylistService.swift in Sources */,
+				A10017 /* PlayerManager.swift in Sources */,
+				A10018 /* SubtitleRenderer.swift in Sources */,
+				A10019 /* LibraryView.swift in Sources */,
+				A10020 /* CreatorsView.swift in Sources */,
+				A10021 /* CreatorDetailView.swift in Sources */,
+				A10022 /* PlaylistsView.swift in Sources */,
+				A10023 /* PlaylistDetailView.swift in Sources */,
+				A10024 /* VideoCardView.swift in Sources */,
+				A10025 /* DownloadsView.swift in Sources */,
+				A10026 /* ActiveDownloadRow.swift in Sources */,
+				A10027 /* PasteLinkSheet.swift in Sources */,
+				A10028 /* PlayerView.swift in Sources */,
+				A10029 /* SubtitleOverlayView.swift in Sources */,
+				A10030 /* AVPlayerViewController+Ext.swift in Sources */,
+				A10031 /* SettingsView.swift in Sources */,
+				A10032 /* StorageView.swift in Sources */,
+				A10033 /* ThumbnailImageView.swift in Sources */,
+				A10034 /* CreatorAvatarView.swift in Sources */,
+				A10035 /* ProgressRingView.swift in Sources */,
+				A10036 /* EmptyStateView.swift in Sources */,
+				A10037 /* OnboardingView.swift in Sources */,
+				A10038 /* Color+Extensions.swift in Sources */,
+				A10039 /* URL+Extensions.swift in Sources */,
+				A10040 /* String+Extensions.swift in Sources */,
+				A10041 /* FileSystemHelper.swift in Sources */,
+				A10042 /* DurationFormatter.swift in Sources */,
+				A10046 /* SubtitleSettings.swift in Sources */,
+				A10047 /* SubtitleSettingsSheet.swift in Sources */,
+				A10048 /* NativeYTExtractor.swift in Sources */,
+				A10049 /* NativeVideoDownloader.swift in Sources */,
+				A10050 /* PythonBridge.swift in Sources */,
+				A10060 /* BackgroundAudio.swift in Sources */,
+				A10051 /* YTDLPService.swift in Sources */,
+				A10055 /* PythonHelper.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E10001 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				A10053 /* Python.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		RS10001 /* Install Python Support */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Install Python Support";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\n# Copy platform-specific lib-dynload into Frameworks/PythonDynload/\n# IMPORTANT: rename .so -> .dylib so Feather re-signs them (Feather signs *.dylib, not *.so)\nrm -rf \"$CODESIGNING_FOLDER_PATH/Frameworks/PythonDynload\"\nmkdir -p \"$CODESIGNING_FOLDER_PATH/Frameworks/PythonDynload\"\n\nif [ \"$EFFECTIVE_PLATFORM_NAME\" = \"-iphonesimulator\" ]; then\n    echo \"Installing Python lib-dynload for iOS Simulator\"\n    ARCH=$(uname -m)\n    if [ \"$ARCH\" = \"arm64\" ]; then\n        SOURCE=\"$PROJECT_DIR/Python.xcframework/ios-arm64_x86_64-simulator/lib-arm64/python3.13/lib-dynload\"\n    else\n        SOURCE=\"$PROJECT_DIR/Python.xcframework/ios-arm64_x86_64-simulator/lib-x86_64/python3.13/lib-dynload\"\n    fi\nelse\n    echo \"Installing Python lib-dynload for iOS Device\"\n    SOURCE=\"$PROJECT_DIR/Python.xcframework/ios-arm64/lib-arm64/python3.13/lib-dynload\"\nfi\n\nDEST=\"$CODESIGNING_FOLDER_PATH/Frameworks/PythonDynload\"\nfor f in \"$SOURCE\"/*.so; do\n    basename=\"${f##*/}\"\n    newname=\"${basename%.so}.dylib\"\n    cp -f \"$f\" \"$DEST/$newname\"\ndone\n\necho \"Copied $(ls \"$DEST\"/*.dylib 2>/dev/null | wc -l | tr -d ' ') .dylib files to Frameworks/PythonDynload\"\necho \"Feather will re-sign all .dylib files automatically\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC10001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC10002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC10003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)/Python.framework/Headers",
+				);
+				INFOPLIST_FILE = YouTubeMinus/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Minus";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.youtubeminus.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "YouTubeMinus/YouTubeMinus-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC10004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)/Python.framework/Headers",
+				);
+				INFOPLIST_FILE = YouTubeMinus/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Minus";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.youtubeminus.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "YouTubeMinus/YouTubeMinus-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C10001 /* Build configuration list for PBXProject "YouTubeMinus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC10001 /* Debug */,
+				BC10002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C10003 /* Build configuration list for PBXNativeTarget "YouTubeMinus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC10003 /* Debug */,
+				BC10004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		PR10001 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+		PR10002 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+		PR10003 /* XCRemoteSwiftPackageReference "Factory" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hmlongco/Factory";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D10001 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = PR10001 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		D10002 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = PR10002 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		D10003 /* Factory */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = PR10003 /* XCRemoteSwiftPackageReference "Factory" */;
+			productName = Factory;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = P10001 /* Project object */;
+}
