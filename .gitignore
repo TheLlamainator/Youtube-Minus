@@ -30,7 +30,8 @@ DerivedData/
 # Swift Package Manager
 .build/
 Packages/
-Package.resolved
+# Keep Package.resolved so SPM resolves the exact same versions on clone
+# Package.resolved
 
 # Testbed / scratch
 testbed/
